@@ -11,5 +11,17 @@
 </p>
 
 <button onclick={()=>cup++}>
-    Add a cup ☕️
+    Add 1 cup ☕️
+</button>
+
+<button onclick={()=>cup+=2}>
+    Add 2 cups ☕️☕️
+</button>
+
+<button onclick={()=>cup-=1}>
+    Remove 1 cup
+</button>
+
+<button onclick={()=>cup=0}>
+    Reset
 </button>
