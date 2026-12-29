@@ -18,7 +18,7 @@
     Add 2 cups ☕️☕️
 </button>
 
-<button onclick={()=>cup-=1}>
+<button onclick={()=>cup-=1} disabled={cup===0}>
     Remove 1 cup
 </button>
 
