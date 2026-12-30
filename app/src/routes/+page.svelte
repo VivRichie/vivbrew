@@ -30,6 +30,8 @@
 
 </div>
 
+<p><a href="/Profile">Profile</a></p>
+
 <style>
     .buttons{
         display:flex;
