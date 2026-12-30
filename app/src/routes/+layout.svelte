@@ -11,6 +11,7 @@
 <nav>
 	<a href="/">My caffeine tracker</a>
 	<a href="/Profile">My profile</a>
+	<a href="/marketplace">Marketplace</a>
 </nav>
 
 <style>
