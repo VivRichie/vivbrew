@@ -8,4 +8,17 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
+<nav>
+	<a href="/">My caffeine tracker</a>
+	<a href="/Profile">My profile</a>
+</nav>
+
+<style>
+	nav{
+		display:flex;
+		flex-direction:row;
+		gap:10px;
+	}
+</style>
+
 {@render children()}
