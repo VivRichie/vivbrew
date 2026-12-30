@@ -10,7 +10,7 @@
     Cups today: {cup}
 </p>
 
-<div class="button">
+<div class="buttons">
 
 <button onclick={()=>cup++}>
     Add 1 cup ☕️
@@ -24,22 +24,27 @@
     Remove 1 cup
 </button>
 
-<button onclick={()=>cup=0}>
+<button class="Reset" onclick={()=>cup=0}>
     Reset
 </button>
 
 </div>
 
 <style>
-    .button{
+    .buttons{
         display:flex;
         flex-direction:row;
         align-items:center;
         gap:20px; /* wide for fat fingers */
     }
-    .button button{
+    .buttons button{ /* "button" is an element within the class "buttons"*/
         width:120px;
         height:120px;
         border-radius:50%;
+    }
+
+    .Reset{
+        background:red;
+        color:white;
     }
 </style>
